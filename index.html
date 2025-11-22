@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Virtual Piano — Simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Virtual Piano</h1>
+      <p class="hint">Keyboard mapping: A S D F G H J (white) — W E T Y U (black)</p>
+    </header>
+
+    <section class="piano" aria-label="Virtual piano keyboard">
+      <!-- One octave shown; duplicate groups to extend -->
+      <div class="white" data-note="C" data-key="A">
+        <span class="label">C<br><small>A</small></span>
+      </div>
+
+      <div class="black" data-note="C#" data-key="W">
+        <span class="label">C#<br><small>W</small></span>
+      </div>
+
+      <div class="white" data-note="D" data-key="S">
+        <span class="label">D<br><small>S</small></span>
+      </div>
+
+      <div class="black" data-note="D#" data-key="E">
+        <span class="label">D#<br><small>E</small></span>
+      </div>
+
+      <div class="white" data-note="E" data-key="D">
+        <span class="label">E<br><small>D</small></span>
+      </div>
+
+      <div class="white" data-note="F" data-key="F">
+        <span class="label">F<br><small>F</small></span>
+      </div>
+
+      <div class="black" data-note="F#" data-key="T">
+        <span class="label">F#<br><small>T</small></span>
+      </div>
+
+      <div class="white" data-note="G" data-key="G">
+        <span class="label">G<br><small>G</small></span>
+      </div>
+
+      <div class="black" data-note="G#" data-key="Y">
+        <span class="label">G#<br><small>Y</small></span>
+      </div>
+
+      <div class="white" data-note="A" data-key="H">
+        <span class="label">A<br><small>H</small></span>
+      </div>
+
+      <div class="black" data-note="A#" data-key="U">
+        <span class="label">A#<br><small>U</small></span>
+      </div>
+
+      <div class="white" data-note="B" data-key="J">
+        <span class="label">B<br><small>J</small></span>
+      </div>
+
+      <!-- second octave (continuation) -->
+      <div class="white" data-note="C2" data-key="K">
+        <span class="label">C<br><small>K</small></span>
+      </div>
+
+      <div class="black" data-note="C#2" data-key="O">
+        <span class="label">C#<br><small>O</small></span>
+      </div>
+
+      <div class="white" data-note="D2" data-key="L">
+        <span class="label">D<br><small>L</small></span>
+      </div>
+
+      <div class="black" data-note="D#2" data-key="P">
+        <span class="label">D#<br><small>P</small></span>
+      </div>
+
+      <div class="white" data-note="E2" data-key=";">
+        <span class="label">E<br><small>;</small></span>
+      </div>
+    </section>
+
+
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
